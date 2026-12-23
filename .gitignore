@@ -1,0 +1,17 @@
+# R session and RStudio state
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+.Renviron
+
+# Local Jupyter and Python files
+.ipynb_checkpoints/
+.venv/
+__pycache__/
+
+# Local environment and OS files
+.env
+.env.local
+.DS_Store
+Thumbs.db
