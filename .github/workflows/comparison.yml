@@ -1,0 +1,29 @@
+name: Salary model comparison
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  compare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: r-lib/actions/setup-r@v2
+        with:
+          use-public-rspm: true
+      - name: Install modeling packages
+        run: Rscript -e 'install.packages(c("glmnet", "randomForest"))'
+      - run: Rscript run.R
+      - run: Rscript compare.R
+      - run: Rscript tests/comparison.R
+      - uses: actions/upload-artifact@v4
+        with:
+          name: salary-comparison
+          path: results/comparison/
+          if-no-files-found: error

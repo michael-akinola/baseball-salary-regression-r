@@ -20,6 +20,10 @@ Adjusted R² measures fit on the full sample. MAE and RMSE use log units. Each p
 
 These specifications come from the original analysis of this same cohort. Validation holds the formulas fixed and cannot account for prior variable selection. Contract information may be unavailable before negotiations. The results describe historical associations and do not establish causality or performance in later seasons.
 
+## Do more flexible models improve prediction?
+
+The [model comparison](docs/comparison.md) benchmarks ridge, lasso, elastic net and random forest against expanded OLS and a mean predictor using shared five-fold splits. This optional analysis requires two additional packages.
+
 ## Reproduce with base R
 
 Run from the repository root with R 4.x. No additional packages are required.
