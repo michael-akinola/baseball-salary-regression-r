@@ -40,6 +40,10 @@ The first run downloads [Watnik's data](https://jse.amstat.org/datasets/baseball
 
 [Model code](R/models.R) · [Validation checks](tests/check.R) · [Original notebook](Prediction_of_Baseball_Hitters_Salary_in_R.ipynb)
 
+## How reliable are the coefficient estimates?
+
+Run `Rscript inference.R` after the main analysis. The [diagnostic guide](docs/inference.md) explains why uncertainty varies across players and how individual observations affect the estimates.
+
 ## Historical notebook
 
 The notebook preserves the initial exploratory work and saved results. Its legacy HTTP import may fail. Use the scripts above for the current analysis.
