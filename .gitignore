@@ -15,3 +15,7 @@ __pycache__/
 .env.local
 .DS_Store
 Thumbs.db
+
+# Local analysis inputs and outputs
+/data/baseball.dat.txt
+/results/
